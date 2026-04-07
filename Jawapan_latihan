@@ -1,0 +1,80 @@
+Soalan 1
+num = int(input("Enter a number: "))
+print("The number is:", num)
+
+Soalan 2
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+sum = num1 + num2
+print("Sum:", sum)
+
+Soalan 3
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+sum = num1 + num2
+difference = num1 - num2
+product = num1 * num2
+
+print("Sum:", sum)
+print("Difference:", difference)
+print("Product:", product)
+
+Soalan 4
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+
+area = length * width
+print("Area of rectangle:", area)
+
+Soalan 5
+radius = float(input("Enter radius: "))
+
+pi = 3.142
+area = pi * radius * radius
+
+print("Area of circle:", area)
+
+Soalan 6
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+print("Hello", name + ", you are", age, "years old.")
+
+Soalan 7
+celsius = float(input("Enter temperature in Celsius: "))
+
+fahrenheit = (celsius * 9/5) + 32
+
+print("Temperature in Fahrenheit:", fahrenheit)
+
+Soalan 8
+price = float(input("Enter price: "))
+quantity = int(input("Enter quantity: "))
+
+total = price * quantity
+
+print("Total price:", total)
+
+Soalan 9
+name = input("Enter student name: ")
+
+mark1 = float(input("Enter mark for subject 1: "))
+mark2 = float(input("Enter mark for subject 2: "))
+mark3 = float(input("Enter mark for subject 3: "))
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("Student:", name)
+print("Total marks:", total)
+print("Average marks:", average)
+
+Soalan 10
+distance = float(input("Enter distance (km): "))
+time = float(input("Enter time (hours): "))
+
+speed = distance / time
+
+print("Average speed is", speed, "km/h")
